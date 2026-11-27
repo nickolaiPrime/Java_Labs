@@ -1,4 +1,4 @@
-package ru.student.animals;
+package ru.Borisov.animals;
 
 public interface Meowable {
     void meow();

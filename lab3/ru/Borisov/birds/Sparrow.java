@@ -1,4 +1,4 @@
-package ru.student.birds;
+package ru.Borisov.birds;
 
 public class Sparrow extends Bird {
     private final String voice;

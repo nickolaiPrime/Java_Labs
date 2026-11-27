@@ -1,4 +1,4 @@
-package ru.student.secrets;
+package ru.Borisov.secrets;
 
 import java.util.Random;
 

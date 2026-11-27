@@ -1,4 +1,4 @@
-package ru.student.geometry;
+package ru.Borisov.geometry;
 
 import java.util.Objects;
 

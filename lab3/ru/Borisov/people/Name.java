@@ -1,4 +1,4 @@
-package ru.student.people;
+package ru.Borisov.people;
 
 public final class Name {
     private final String lastName;

@@ -1,4 +1,4 @@
-package ru.student.birds;
+package ru.Borisov.birds;
 
 public abstract class Bird {
     private final String name;

@@ -1,4 +1,4 @@
-package ru.student.birds;
+package ru.Borisov.birds;
 
 import java.util.Random;
 

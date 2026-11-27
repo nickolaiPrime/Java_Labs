@@ -1,4 +1,4 @@
-package ru.student.animals;
+package ru.Borisov.animals;
 
 public class Cat implements Meowable {
     private final String name;

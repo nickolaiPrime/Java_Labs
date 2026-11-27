@@ -1,4 +1,4 @@
-package ru.student.animals;
+package ru.Borisov.animals;
 
 public class RobotCat implements Meowable {
     private final String model;
