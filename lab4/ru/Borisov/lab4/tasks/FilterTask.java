@@ -6,12 +6,6 @@ import java.util.Objects;
 import java.util.function.Predicate;
 
 public class FilterTask {
-    private final String name;
-
-    public FilterTask(String name) {
-        this.name = name;
-    }
-
     public <T> List<T> filter(List<T> source, Predicate<? super T> condition) {
         Objects.requireNonNull(source, "Исходный список не должен быть null.");
         Objects.requireNonNull(condition, "Условие не должно быть null.");
@@ -23,10 +17,5 @@ public class FilterTask {
             }
         }
         return result;
-    }
-
-    @Override
-    public String toString() {
-        return "Задача «Фильтр»{" + name + "}";
     }
 }
